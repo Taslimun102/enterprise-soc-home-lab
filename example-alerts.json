@@ -1,0 +1,25 @@
+{
+  "dataset": "synthetic training events",
+  "events": 7,
+  "alerts": [
+    {
+      "rule": "Repeated authentication failures followed by success",
+      "severity": "review",
+      "source": "training-host-a",
+      "event_id": "E04",
+      "evidence_count": 3
+    },
+    {
+      "rule": "Audit telemetry interrupted",
+      "severity": "high",
+      "source": "training-host-b",
+      "event_id": "E05"
+    },
+    {
+      "rule": "Privileged account change requires review",
+      "severity": "review",
+      "source": "training-host-b",
+      "event_id": "E06"
+    }
+  ]
+}
